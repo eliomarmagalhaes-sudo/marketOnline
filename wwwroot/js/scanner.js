@@ -1,0 +1,1 @@
+console.log("ZXing scanner real loaded");
